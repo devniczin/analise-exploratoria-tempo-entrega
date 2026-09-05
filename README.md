@@ -48,7 +48,16 @@ analise-tempo-entrega-rj/
 
 ## Principais conclusões
 
-*(Preencher após rodar o notebook com os dados reais — ver seção final do notebook.)*
+## Principais conclusões
+
+Analisando 45.593 entregas do dataset, os fatores que mais impactam o tempo de entrega, em ordem de força do efeito, são:
+
+- **Período de festival é o fator isolado mais forte**: tempo médio quase dobra em dias de festival (45,5 min contra 25,99 min em dias normais). Ressalva: amostra pequena (886 entregas contra 44.048), então é um sinal forte, não uma certeza estatística robusta.
+- **Entregas múltiplas têm efeito forte e consistente**: de 22,9 min (nenhuma entrega extra) para 47,8 min (3 entregas simultâneas).
+- **Trânsito tem efeito claro, mas moderado**: mediana sobe de 20 min (trânsito leve) para 31 min (congestionamento).
+- **Clima tem efeito visível, mas menor que trânsito**: dias de sol têm mediana de 20 min; a maioria das outras condições fica em 26-29 min.
+- **Distância tem correlação fraca (r = 0,32)**: o achado mais contraintuitivo — fatores operacionais pesam mais que distância pura neste dataset.
+- **Diferença entre tipos de cidade — achado não confiável**: "Semi-Urban" aparenta ter tempo bem maior, mas representa só 162 das 45.593 entregas (0,36%) — amostra pequena demais pra sustentar conclusão.
 
 ## Stack
 
