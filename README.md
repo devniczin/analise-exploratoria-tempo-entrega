@@ -13,7 +13,7 @@ Dataset: **Food Delivery Dataset** (Kaggle, autor Gaurav Malik).
 ## Estrutura do repositório
 
 ```
-analise-tempo-entrega-rj/
+analise-exploratoria-tempo-entrega/
 ├── data/
 │   └── deliverytime.csv       # baixe do Kaggle e coloque aqui (não versionado)
 ├── notebooks/
@@ -23,6 +23,8 @@ analise-tempo-entrega-rj/
 ```
 
 ## Como rodar
+
+
 
 1. Baixe o dataset no Kaggle (busque "Food Delivery Dataset", autor Gaurav Malik) e salve como `data/deliverytime.csv`.
 2. Crie um ambiente virtual e instale as dependências:
@@ -46,7 +48,7 @@ analise-tempo-entrega-rj/
 5. Entregas múltiplas atrasam a entrega individual?
 6. Período de festival impacta o tempo?
 
-## Principais conclusões
+
 
 ## Principais conclusões
 
